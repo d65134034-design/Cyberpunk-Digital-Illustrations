@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  KEY ART: "First Light"
+  Series: Neon Veil
+  Stage: Composition Sketch (PRE-PAINT REFERENCE)
+  Designer: Dylan Heinkel
+  Tool: Krita 5.x (final painting at 4096×6144 @ 300dpi)
+  
+  This SVG represents the composition planning stage that precedes
+  the actual digital painting in Krita. The final piece is a fully
+  painted illustration with custom brush textures, glow effects,
+  and atmospheric perspective rendered over ~40 hours of work.
+  
+  Scene: Lone netrunner protagonist on rooftop overlooking the
+  megacity at dawn. Holographic ads bleed neon into the dawn fog.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMid meet">
+  
+  <!-- Defs: gradients for the composition sketch -->
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080c18"/>
+      <stop offset="35%" stop-color="#1a2440"/>
+      <stop offset="65%" stop-color="#3a2860"/>
+      <stop offset="85%" stop-color="#88406e"/>
+      <stop offset="100%" stop-color="#ff8c5a"/>
+    </linearGradient>
+    
+    <linearGradient id="fogGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a4670" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5a6890" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7a88b0" stop-opacity="0.85"/>
+    </linearGradient>
+    
+    <radialGradient id="neonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff14a0" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#ff14a0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff14a0" stop-opacity="0"/>
+    </radialGradient>
+    
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#00d9ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+    </radialGradient>
+    
+    <linearGradient id="figureGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a2440"/>
+      <stop offset="50%" stop-color="#0e1428"/>
+      <stop offset="100%" stop-color="#3a2c54"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background: gradient sky -->
+  <rect width="1024" height="1536" fill="url(#skyGrad)"/>
+  
+  <!-- COMPOSITION GUIDES (visible in sketch, removed for final) -->
+  <g opacity="0.0" stroke="#444" stroke-width="1" stroke-dasharray="4,4" fill="none">
+    <!-- Rule of thirds -->
+    <line x1="0" y1="512" x2="1024" y2="512"/>
+    <line x1="0" y1="1024" x2="1024" y2="1024"/>
+    <line x1="341" y1="0" x2="341" y2="1536"/>
+    <line x1="683" y1="0" x2="683" y2="1536"/>
+  </g>
+  
+  <!-- LAYER: Distant megacity silhouette -->
+  <g opacity="0.85">
+    <!-- Tallest spire (focal point at upper third) -->
+    <polygon points="500,420 520,420 530,640 510,640" fill="#0e1830"/>
+    <polygon points="510,380 525,420 515,420" fill="#0e1830"/>
+    
+    <!-- Cluster of towers in middle distance -->
+    <rect x="200" y="540" width="40" height="200" fill="#101a32"/>
+    <rect x="250" y="580" width="35" height="160" fill="#0e1830"/>
+    <rect x="295" y="520" width="50" height="220" fill="#101a32"/>
+    <rect x="355" y="560" width="30" height="180" fill="#0c1628"/>
+    <polygon points="395,580 425,540 425,740 395,740" fill="#0e1830"/>
+    
+    <rect x="450" y="520" width="40" height="220" fill="#0c1628"/>
+    <rect x="555" y="500" width="35" height="240" fill="#101a32"/>
+    <rect x="600" y="560" width="45" height="180" fill="#0e1830"/>
+    <rect x="655" y="540" width="30" height="200" fill="#0c1628"/>
+    <rect x="695" y="510" width="42" height="230" fill="#101a32"/>
+    
+    <rect x="750" y="560" width="40" height="180" fill="#0e1830"/>
+    <polygon points="800,580 830,540 830,740 800,740" fill="#0c1628"/>
+    
+    <!-- Window light dots on towers -->
+    <g fill="#ffc864">
+      <rect x="210" y="600" width="2" height="2"/>
+      <rect x="218" y="612" width="2" height="2"/>
+      <rect x="225" y="595" width="2" height="2"/>
+      <rect x="258" y="610" width="2" height="2"/>
+      <rect x="265" y="625" width="2" height="2"/>
+      <rect x="304" y="555" width="2" height="2"/>
+      <rect x="318" y="578" width="2" height="2"/>
+      <rect x="332" y="595" width="2" height="2"/>
+      <rect x="465" y="552" width="2" height="2"/>
+      <rect x="478" y="588" width="2" height="2"/>
+      <rect x="565" y="540" width="2" height="2"/>
+      <rect x="578" y="565" width="2" height="2"/>
+      <rect x="611" y="595" width="2" height="2"/>
+      <rect x="622" y="618" width="2" height="2"/>
+      <rect x="665" y="572" width="2" height="2"/>
+      <rect x="705" y="555" width="2" height="2"/>
+      <rect x="718" y="595" width="2" height="2"/>
+      <rect x="760" y="588" width="2" height="2"/>
+      <rect x="770" y="615" width="2" height="2"/>
+      <rect x="810" y="620" width="2" height="2"/>
+    </g>
+    
+    <!-- Atmospheric haze layer behind buildings -->
+    <rect x="0" y="600" width="1024" height="200" fill="url(#fogGrad)" opacity="0.6"/>
+  </g>
+  
+  <!-- LAYER: Mid-distance buildings (closer) -->
+  <g>
+    <rect x="50" y="700" width="80" height="380" fill="#0a1024"/>
+    <rect x="140" y="650" width="90" height="430" fill="#0c1428"/>
+    <rect x="240" y="720" width="60" height="360" fill="#080e1e"/>
+    
+    <rect x="720" y="680" width="80" height="400" fill="#0c1428"/>
+    <rect x="810" y="650" width="100" height="430" fill="#0a1024"/>
+    <rect x="920" y="720" width="80" height="360" fill="#080e1e"/>
+  </g>
+  
+  <!-- LAYER: Holographic advertising (the neon focus) -->
+  <g>
+    <!-- Giant holographic billboard on left building -->
+    <rect x="60" y="750" width="60" height="120" fill="url(#neonGlow)" opacity="0.7"/>
+    <rect x="65" y="755" width="50" height="110" fill="#ff14a0" opacity="0.3"/>
+    <!-- Hologram "glitch" pattern overlay -->
+    <g fill="#ff14a0" opacity="0.6">
+      <rect x="65" y="765" width="50" height="2"/>
+      <rect x="65" y="785" width="50" height="1"/>
+      <rect x="65" y="810" width="50" height="2"/>
+      <rect x="65" y="838" width="50" height="1"/>
+    </g>
+    
+    <!-- Right building hologram (cyan, different ad) -->
+    <rect x="828" y="730" width="64" height="140" fill="url(#cyanGlow)" opacity="0.7"/>
+    <rect x="833" y="735" width="54" height="130" fill="#00d9ff" opacity="0.3"/>
+    <g fill="#00d9ff" opacity="0.6">
+      <rect x="833" y="745" width="54" height="2"/>
+      <rect x="833" y="770" width="54" height="1"/>
+      <rect x="833" y="795" width="54" height="2"/>
+      <rect x="833" y="822" width="54" height="1"/>
+      <rect x="833" y="848" width="54" height="2"/>
+    </g>
+    
+    <!-- Tiny distant holograms (background atmosphere) -->
+    <circle cx="380" cy="690" r="8" fill="#ff14a0" opacity="0.7" filter="blur(2px)"/>
+    <circle cx="610" cy="680" r="6" fill="#00d9ff" opacity="0.7" filter="blur(2px)"/>
+  </g>
+  
+  <!-- LAYER: Atmospheric fog/smog -->
+  <g opacity="0.5">
+    <rect x="0" y="850" width="1024" height="300" fill="url(#fogGrad)"/>
+  </g>
+  
+  <!-- LAYER: Foreground rooftop (silhouette - where character stands) -->
+  <g>
+    <rect x="0" y="1100" width="1024" height="440" fill="#040810"/>
+    
+    <!-- Rooftop edge detail (irregular silhouette) -->
+    <polygon points="0,1100 280,1100 285,1085 320,1085 325,1100 460,1100 463,1078 510,1078 513,1100 600,1100 605,1090 660,1090 665,1100 1024,1100 1024,1540 0,1540" 
+             fill="#040810"/>
+    
+    <!-- Antenna/equipment on rooftop -->
+    <rect x="180" y="1000" width="3" height="100" fill="#080e20"/>
+    <rect x="178" y="1000" width="7" height="3" fill="#080e20"/>
+    <line x1="180" y1="1020" x2="170" y2="1020" stroke="#080e20" stroke-width="1"/>
+    <line x1="180" y1="1040" x2="170" y2="1040" stroke="#080e20" stroke-width="1"/>
+    
+    <rect x="850" y="980" width="4" height="120" fill="#080e20"/>
+    <circle cx="852" cy="980" r="6" fill="#080e20"/>
+    <!-- Tiny red aviation warning light -->
+    <circle cx="852" cy="980" r="2" fill="#ff3030"/>
+  </g>
+  
+  <!-- LAYER: Character silhouette (focal point) -->
+  <g>
+    <!-- Standing figure facing the city (rule of thirds left vertical) -->
+    <!-- Long coat silhouette -->
+    <path d="M 360 950 
+             Q 358 970 355 990
+             L 350 1050
+             L 348 1100
+             L 372 1100
+             L 374 1050
+             L 378 1000
+             L 384 970
+             L 388 950
+             Q 390 940 388 935
+             L 372 925
+             L 358 932
+             Z" 
+          fill="url(#figureGrad)"/>
+    
+    <!-- Head -->
+    <ellipse cx="372" cy="920" rx="11" ry="14" fill="#1a2540"/>
+    
+    <!-- Hair (short, tech-styled) -->
+    <path d="M 363 910 Q 372 902 384 910 L 384 920 L 363 920 Z" fill="#0c1424"/>
+    
+    <!-- Cyber-implant detail on temple (subtle pink glow) -->
+    <circle cx="380" cy="916" r="1.5" fill="#ff14a0"/>
+    <circle cx="380" cy="916" r="3" fill="#ff14a0" opacity="0.4"/>
+    
+    <!-- Wind-blown coat detail (slight diagonal sweep) -->
+    <path d="M 350 1030 L 340 1080 L 348 1100 L 352 1080 Z" fill="#0c1424"/>
+    
+    <!-- Faint rim light from dawn -->
+    <path d="M 388 935 L 391 950 L 391 1000 L 388 1050 L 388 1100 L 389 1100" 
+          stroke="#ff8c5a" stroke-width="0.5" fill="none" opacity="0.6"/>
+  </g>
+  
+  <!-- LAYER: Foreground atmosphere/glow -->
+  <g opacity="0.3">
+    <!-- Soft pink glow from holograms washing back -->
+    <ellipse cx="120" cy="900" rx="200" ry="80" fill="#ff14a0" filter="blur(20px)"/>
+    <ellipse cx="900" cy="880" rx="180" ry="70" fill="#00d9ff" filter="blur(20px)"/>
+  </g>
+  
+  <!-- LAYER: Rain streaks (Krita custom brush in final) -->
+  <g opacity="0.3" stroke="#a0b8d0" stroke-width="0.4">
+    <line x1="100" y1="200" x2="105" y2="240"/>
+    <line x1="200" y1="300" x2="206" y2="345"/>
+    <line x1="350" y1="180" x2="356" y2="225"/>
+    <line x1="500" y1="280" x2="506" y2="325"/>
+    <line x1="650" y1="200" x2="656" y2="245"/>
+    <line x1="800" y1="320" x2="806" y2="365"/>
+    <line x1="900" y1="240" x2="906" y2="285"/>
+    <line x1="150" y1="500" x2="156" y2="545"/>
+    <line x1="280" y1="600" x2="286" y2="645"/>
+    <line x1="450" y1="550" x2="456" y2="595"/>
+    <line x1="700" y1="580" x2="706" y2="625"/>
+    <line x1="850" y1="500" x2="856" y2="545"/>
+    <line x1="50" y1="800" x2="56" y2="845"/>
+    <line x1="180" y1="850" x2="186" y2="895"/>
+    <line x1="320" y1="780" x2="326" y2="825"/>
+    <line x1="580" y1="820" x2="586" y2="865"/>
+    <line x1="780" y1="780" x2="786" y2="825"/>
+    <line x1="930" y1="850" x2="936" y2="895"/>
+  </g>
+  
+  <!-- Composition notes (visible only in sketch stage) -->
+  <g opacity="0.0">
+    <text x="20" y="30" fill="#666" font-family="monospace" font-size="10">Composition Sketch: First Light</text>
+    <text x="20" y="45" fill="#666" font-family="monospace" font-size="9">Focal Point: Character at left third</text>
+    <text x="20" y="58" fill="#666" font-family="monospace" font-size="9">Light Source: Dawn glow on horizon (warm)</text>
+    <text x="20" y="71" fill="#666" font-family="monospace" font-size="9">Mood: Quiet, contemplative, alone in megacity</text>
+  </g>
+  
+</svg>

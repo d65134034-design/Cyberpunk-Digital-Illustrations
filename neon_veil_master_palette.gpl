@@ -1,0 +1,104 @@
+GIMP Palette
+Name: Neon Veil - Cyberpunk Master Palette
+Columns: 8
+# Designer: Dylan Heinkel
+# Tool: Krita 5.x
+# Description: Master color palette for the Neon Veil cyberpunk concept art series
+# Total swatches: 64 organized into themed groups
+
+# ===== GROUP 1: NEON ACCENTS (signature glow colors) =====
+255  20 147 Neon Magenta
+236   8 224 Hot Pink Glow
+255   0 110 Burning Coral
+255  41 117 Lipstick Neon
+  0 255 255 Cyan Pulse
+  0 217 255 Electric Blue
+ 70 230 240 Ice Cyan
+255 248  10 Sodium Yellow
+
+# ===== GROUP 2: SHADOWS (deep, atmospheric) =====
+  8  12  24 Void Black
+ 14  22  44 Midnight Shadow
+ 22  31  58 Industrial Steel
+ 30  42  72 Deep Twilight
+ 38  54  90 Cool Slate
+ 46  62  98 Atmospheric Haze
+ 55  72 110 Hazy Distance
+ 66  85 124 Smog Layer
+
+# ===== GROUP 3: SKIN TONES (cyberpunk-lit) =====
+245 198 168 Pale Highlight
+220 168 142 Warm Skin
+192 138 112 Mid Skin
+158 108  82 Shadow Skin
+124  82  60 Deep Shadow
+ 92  58  44 Crevice Tone
+242 178 200 Cybernetic Skin Pink
+208 144 188 Bio-Implant Tone
+
+# ===== GROUP 4: METALS (gunmetal, brass, chrome) =====
+185 195 205 Chrome Highlight
+148 158 172 Brushed Aluminum
+112 124 142 Gunmetal
+ 78  88 104 Dark Steel
+ 52  60  76 Industrial Iron
+176 138  88 Brass Highlight
+138 100  56 Aged Brass
+ 96  68  36 Tarnished Brass
+
+# ===== GROUP 5: GLASS & PLASTIC =====
+ 32  68 110 Tinted Glass Deep
+ 64 108 158 Tinted Glass Mid
+112 168 220 Tinted Glass Light
+208 230 255 Clear Glass Highlight
+ 88  44 128 Holographic Purple
+148  88 200 UV Plastic
+220 180 255 Pearlescent
+255 220 240 Soft Plastic Pink
+
+# ===== GROUP 6: ATMOSPHERIC FX (rain, smoke, neon haze) =====
+180 200 230 Cold Mist
+158 178 210 Sodium Glow
+130 158 188 Distant Light
+108 138 168 Rain Diffusion
+255 184  92 Sodium Lamp Core
+245 142  68 Streetlight Orange
+220 100  48 Warm Glow
+185  68  32 Inner Lamp
+
+# ===== GROUP 7: PROP COLORS (varied for cyberware) =====
+ 22 188 130 Med-Tech Green
+ 18 148 102 Surgical Mint
+ 92 200 158 Vital Sign Green
+156 218 188 Diagnostic Glow
+208  18  18 Warning Red
+158  12  12 Danger Crimson
+ 92   8  20 Blood Tone
+ 60 188  88 Faction Emerald
+
+# ===== GROUP 8: SPECIALTY (highlights for FX layers) =====
+255 255 255 Pure White
+240 240 240 Off White
+255 255 224 Warm Highlight
+240 248 255 Cool Highlight
+255 200 255 Glow Pink
+200 255 255 Glow Cyan
+255 240 200 Glow Yellow
+180 255 220 Hologram Green
+
+# Notes on palette usage:
+# 
+# WORKFLOW SUGGESTIONS:
+# 1. Start with Group 2 (Shadows) for the base composition - establish dark atmosphere
+# 2. Add Group 4-5 (Metals/Glass) for environment structure
+# 3. Layer Group 6 (Atmospheric) for depth and mood
+# 4. Top with Group 1 (Neon Accents) for signature glow points
+# 5. Use Group 3 (Skin) sparingly to draw eye to characters
+# 6. Group 7-8 for accent details and final FX layer
+# 
+# KRITA-SPECIFIC:
+# - Load via: Settings → Configure Krita → Resource Management → Palettes
+# - Save .gpl to: ~/.local/share/krita/palettes/ (Linux/Mac)
+# - Or: C:\Users\<user>\AppData\Roaming\krita\palettes\ (Windows)
+# - Use with the "Soft Eraser" preset for subtle blending
+# - Combine with "Wet Mix Brush" for painterly glow effects

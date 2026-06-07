@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CHARACTER DESIGN: "Anya / The Netrunner"
+  Series: Neon Veil
+  Stage: Pose Reference & Color Composition
+  Designer: Dylan Heinkel
+  Tool: Krita 5.x
+  
+  This is a 3-pose character turnaround composition showing
+  the protagonist's design language: tech-augmented, kinetic,
+  and visually contrasted between organic skin and synthetic implants.
+  
+  The final paintings show:
+  - Three-quarter front view (hero shot)
+  - Side profile (showing spine/neck implants)
+  - Back view (showing data port cluster)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet">
+  
+  <defs>
+    <linearGradient id="charBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1428"/>
+      <stop offset="50%" stop-color="#0e1428"/>
+      <stop offset="100%" stop-color="#080c18"/>
+    </linearGradient>
+    
+    <linearGradient id="skinTone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#88503c"/>
+      <stop offset="40%" stop-color="#c08a70"/>
+      <stop offset="100%" stop-color="#dca088"/>
+    </linearGradient>
+    
+    <linearGradient id="implant" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#404858"/>
+      <stop offset="50%" stop-color="#202830"/>
+      <stop offset="100%" stop-color="#101820"/>
+    </linearGradient>
+    
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff14a0" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#ff14a0" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff14a0" stop-opacity="0"/>
+    </radialGradient>
+    
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#00d9ff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1536" height="1024" fill="url(#charBg)"/>
+  
+  <!-- Reference grid (light, for character sheet) -->
+  <g opacity="0.1" stroke="#5a6480" stroke-width="0.5" fill="none">
+    <line x1="0" y1="200" x2="1536" y2="200"/>
+    <line x1="0" y1="400" x2="1536" y2="400"/>
+    <line x1="0" y1="600" x2="1536" y2="600"/>
+    <line x1="0" y1="800" x2="1536" y2="800"/>
+  </g>
+  
+  <!-- ============================================ -->
+  <!-- POSE 1: Three-quarter front (hero shot) -->
+  <!-- ============================================ -->
+  <g transform="translate(256, 0)">
+    
+    <!-- Pose label -->
+    <text x="0" y="100" fill="#6a7898" font-family="monospace" font-size="11">FRONT 3/4</text>
+    
+    <!-- Body silhouette base -->
+    <!-- Head -->
+    <ellipse cx="0" cy="180" rx="32" ry="42" fill="url(#skinTone)"/>
+    
+    <!-- Hair (short, asymmetric undercut) -->
+    <path d="M -32,158 
+             Q -28,140 -10,135 
+             Q 8,128 22,135 
+             Q 32,142 32,160 
+             L 32,180 
+             L 28,170 
+             L 12,165 
+             L -4,168 
+             L -18,172 
+             L -32,178 Z" 
+          fill="#0c1018"/>
+    
+    <!-- Side undercut shaved (skin showing) -->
+    <path d="M -32,178 L -32,200 L -22,200 L -22,180 Z" fill="url(#skinTone)"/>
+    
+    <!-- Cyber-implant: temple port -->
+    <rect x="22" y="175" width="6" height="3" fill="url(#implant)"/>
+    <circle cx="25" cy="176" r="1" fill="#ff14a0"/>
+    <circle cx="25" cy="176" r="3" fill="url(#pinkGlow)"/>
+    
+    <!-- Neck -->
+    <path d="M -16,215 L -16,260 L 16,260 L 16,215 Z" fill="url(#skinTone)"/>
+    
+    <!-- Neck implant (data port) -->
+    <rect x="-8" y="240" width="16" height="14" fill="url(#implant)" rx="2"/>
+    <rect x="-6" y="244" width="3" height="6" fill="#00d9ff"/>
+    <rect x="-1" y="244" width="3" height="6" fill="#00d9ff"/>
+    <rect x="4" y="244" width="3" height="6" fill="#00d9ff"/>
+    <rect x="-8" y="240" width="16" height="14" fill="url(#cyanGlow)" opacity="0.5"/>
+    
+    <!-- Torso (tech jacket) -->
+    <path d="M -50,260 
+             L -55,290 
+             L -52,360 
+             L -48,420 
+             L -28,485 
+             L 28,485 
+             L 48,420 
+             L 52,360 
+             L 55,290 
+             L 50,260 
+             L 30,250 
+             L 16,260 
+             L -16,260 
+             L -30,250 Z" 
+          fill="#181c30"/>
+    
+    <!-- Jacket detail: chest closure with pink seam -->
+    <line x1="0" y1="270" x2="0" y2="440" stroke="#ff14a0" stroke-width="1.2" opacity="0.85"/>
+    <line x1="0" y1="270" x2="0" y2="440" stroke="#ff14a0" stroke-width="3" opacity="0.3"/>
+    
+    <!-- Jacket details: shoulder seams -->
+    <line x1="-50,275" x2="-50,275" stroke="#2a3050" stroke-width="0.8"/>
+    <path d="M -50,275 L -40,290" stroke="#2a3050" stroke-width="0.8" fill="none"/>
+    <path d="M 50,275 L 40,290" stroke="#2a3050" stroke-width="0.8" fill="none"/>
+    
+    <!-- Left arm -->
+    <path d="M -50,290 L -65,320 L -75,380 L -78,440 L -68,448 L -58,400 L -50,355 Z" fill="#181c30"/>
+    
+    <!-- Right arm (full cyber prosthesis - chrome detail) -->
+    <path d="M 50,290 L 65,320 L 75,380 L 80,450 L 70,460 L 60,410 L 52,355 Z" fill="url(#implant)"/>
+    
+    <!-- Cyber arm panel detail -->
+    <rect x="62" y="335" width="14" height="6" fill="#404858" opacity="0.7"/>
+    <rect x="64" y="337" width="2" height="2" fill="#00d9ff"/>
+    <rect x="68" y="337" width="2" height="2" fill="#00d9ff"/>
+    <rect x="72" y="337" width="2" height="2" fill="#00d9ff"/>
+    
+    <!-- Cyber arm joint at elbow -->
+    <circle cx="72" cy="382" r="4" fill="#202830"/>
+    <circle cx="72" cy="382" r="2" fill="#00d9ff" opacity="0.7"/>
+    
+    <!-- Hands (organic left, mech right) -->
+    <ellipse cx="-72" cy="455" rx="8" ry="12" fill="url(#skinTone)"/>
+    <rect x="63" y="455" width="14" height="20" fill="url(#implant)" rx="3"/>
+    
+    <!-- Legs (tech pants) -->
+    <path d="M -28,485 L -32,560 L -36,650 L -40,750 L -32,760 L -22,680 L -12,600 L -8,520 Z" fill="#101420"/>
+    <path d="M 28,485 L 32,560 L 36,650 L 40,750 L 32,760 L 22,680 L 12,600 L 8,520 Z" fill="#101420"/>
+    
+    <!-- Pants detail: side stripe -->
+    <line x1="-36" y1="500" x2="-40" y2="745" stroke="#ff14a0" stroke-width="0.8" opacity="0.7"/>
+    <line x1="36" y1="500" x2="40" y2="745" stroke="#ff14a0" stroke-width="0.8" opacity="0.7"/>
+    
+    <!-- Boots -->
+    <path d="M -42,755 L -22,755 L -18,780 L -42,780 Z" fill="#080c18"/>
+    <path d="M 42,755 L 22,755 L 18,780 L 42,780 Z" fill="#080c18"/>
+    
+    <!-- Face features (light suggestion) -->
+    <ellipse cx="-8" cy="178" rx="2" ry="1.5" fill="#0c1018"/>
+    <ellipse cx="8" cy="178" rx="2" ry="1.5" fill="#0c1018"/>
+    <!-- Cybernetic eye glow (subtle, left eye) -->
+    <circle cx="-8" cy="178" r="0.8" fill="#00d9ff"/>
+    
+  </g>
+  
+  <!-- ============================================ -->
+  <!-- POSE 2: Side profile -->
+  <!-- ============================================ -->
+  <g transform="translate(768, 0)">
+    <text x="-30" y="100" fill="#6a7898" font-family="monospace" font-size="11">SIDE PROFILE</text>
+    
+    <!-- Side head -->
+    <ellipse cx="0" cy="180" rx="28" ry="42" fill="url(#skinTone)"/>
+    
+    <!-- Hair from side -->
+    <path d="M -28,160 Q -22,138 0,135 Q 22,140 28,160 L 28,178 L 14,170 L 0,168 L -14,172 L -28,178 Z" fill="#0c1018"/>
+    
+    <!-- Temple implant visible -->
+    <rect x="-25" y="175" width="6" height="4" fill="url(#implant)"/>
+    <circle cx="-22" cy="177" r="1" fill="#ff14a0"/>
+    
+    <!-- Spine cluster (visible from side) - 4 data ports running down neck/back -->
+    <rect x="22" y="225" width="8" height="6" fill="url(#implant)" rx="1"/>
+    <circle cx="26" cy="228" r="0.8" fill="#00d9ff"/>
+    
+    <rect x="26" y="245" width="10" height="6" fill="url(#implant)" rx="1"/>
+    <circle cx="31" cy="248" r="0.8" fill="#00d9ff"/>
+    
+    <rect x="28" y="270" width="10" height="6" fill="url(#implant)" rx="1"/>
+    <circle cx="33" cy="273" r="0.8" fill="#00d9ff"/>
+    
+    <rect x="30" y="298" width="12" height="6" fill="url(#implant)" rx="1"/>
+    <circle cx="36" cy="301" r="0.8" fill="#00d9ff"/>
+    
+    <!-- Side glow halo -->
+    <ellipse cx="33" cy="262" rx="14" ry="50" fill="url(#cyanGlow)" opacity="0.4"/>
+    
+    <!-- Side body silhouette -->
+    <path d="M -28,215 
+             Q -32,260 -34,310 
+             Q -36,380 -32,440 
+             Q -30,480 -28,485
+             L 0,500
+             L 24,485
+             Q 30,440 32,380
+             Q 36,310 32,260
+             Q 28,225 0,215
+             Z" 
+          fill="#181c30"/>
+    
+    <!-- Hair detail down back (longer in back, undercut on side) -->
+    <path d="M -28,178 Q -20,210 -22,250" stroke="#0c1018" stroke-width="3" fill="none"/>
+    
+    <!-- Side leg (one visible) -->
+    <path d="M -10,500 L -12,580 L -14,670 L -16,760 L -8,765 L 0,690 L 6,600 L 10,520 Z" fill="#101420"/>
+    
+    <!-- Pant stripe from side -->
+    <line x1="-14" y1="520" x2="-16" y2="755" stroke="#ff14a0" stroke-width="0.8" opacity="0.7"/>
+    
+    <!-- Side boot -->
+    <path d="M -20,760 L 8,760 L 4,782 L -22,782 Z" fill="#080c18"/>
+    
+  </g>
+  
+  <!-- ============================================ -->
+  <!-- POSE 3: Back view (showing implant cluster) -->
+  <!-- ============================================ -->
+  <g transform="translate(1280, 0)">
+    <text x="-20" y="100" fill="#6a7898" font-family="monospace" font-size="11">BACK</text>
+    
+    <!-- Back of head -->
+    <ellipse cx="0" cy="180" rx="32" ry="42" fill="url(#skinTone)"/>
+    
+    <!-- Hair from back (undercut visible, longer top fold) -->
+    <path d="M -32,158 Q -22,135 0,132 Q 22,135 32,158 L 32,182 L 0,176 L -32,182 Z" fill="#0c1018"/>
+    
+    <!-- Shaved sides showing skin -->
+    <path d="M -32,182 L -32,210 L -28,210 L -28,184 Z" fill="url(#skinTone)"/>
+    <path d="M 32,182 L 32,210 L 28,210 L 28,184 Z" fill="url(#skinTone)"/>
+    
+    <!-- BACK NECK IMPLANT CLUSTER - the signature design feature -->
+    <!-- Central spine line of data ports -->
+    <g>
+      <!-- Port 1: Cervical (top) -->
+      <rect x="-7" y="220" width="14" height="9" fill="url(#implant)" rx="1.5"/>
+      <rect x="-4" y="222" width="2" height="5" fill="#00d9ff"/>
+      <rect x="0" y="222" width="2" height="5" fill="#00d9ff"/>
+      <rect x="4" y="222" width="2" height="5" fill="#00d9ff"/>
+      
+      <!-- Port 2: Upper thoracic -->
+      <rect x="-9" y="240" width="18" height="11" fill="url(#implant)" rx="1.5"/>
+      <rect x="-7" y="242" width="3" height="7" fill="#ff14a0"/>
+      <rect x="-2" y="242" width="3" height="7" fill="#ff14a0"/>
+      <rect x="3" y="242" width="3" height="7" fill="#ff14a0"/>
+      
+      <!-- Port 3: Larger central (the primary input) -->
+      <rect x="-12" y="262" width="24" height="14" fill="url(#implant)" rx="2"/>
+      <circle cx="-6" cy="269" r="2" fill="#00d9ff"/>
+      <circle cx="0" cy="269" r="2" fill="#ff14a0"/>
+      <circle cx="6" cy="269" r="2" fill="#00d9ff"/>
+      
+      <!-- Port 4: Lower thoracic -->
+      <rect x="-10" y="285" width="20" height="11" fill="url(#implant)" rx="1.5"/>
+      <rect x="-8" y="287" width="3" height="7" fill="#00d9ff"/>
+      <rect x="-2" y="287" width="3" height="7" fill="#00d9ff"/>
+      <rect x="5" y="287" width="3" height="7" fill="#00d9ff"/>
+      
+      <!-- Port 5: Lumbar (smallest, bottom) -->
+      <rect x="-6" y="306" width="12" height="8" fill="url(#implant)" rx="1.5"/>
+      <rect x="-3" y="308" width="6" height="4" fill="#00d9ff"/>
+    </g>
+    
+    <!-- Glow halo behind implant cluster -->
+    <ellipse cx="0" cy="265" rx="28" ry="60" fill="url(#cyanGlow)" opacity="0.45"/>
+    <ellipse cx="0" cy="265" rx="20" ry="40" fill="url(#pinkGlow)" opacity="0.3"/>
+    
+    <!-- Body (back, jacket cut to show implants) -->
+    <path d="M -50,220 
+             L -52,280 
+             L -48,355 
+             L -44,420 
+             L -28,485 
+             L 28,485 
+             L 44,420 
+             L 48,355 
+             L 52,280 
+             L 50,220 
+             L 30,210 
+             L -30,210 Z" 
+          fill="#181c30"/>
+    
+    <!-- Jacket cutaway hole (showing implants underneath) -->
+    <path d="M -16,210 L -16,330 L 16,330 L 16,210 Z" fill="#0a0e1a"/>
+    
+    <!-- Back arm details (cyber arm visible from back) -->
+    <path d="M 50,225 L 65,260 L 75,330 L 80,400 L 70,408 L 60,355 L 52,295 Z" fill="url(#implant)"/>
+    <path d="M -50,225 L -65,260 L -75,330 L -78,400 L -68,408 L -58,355 L -50,295 Z" fill="#181c30"/>
+    
+    <!-- Back of legs -->
+    <path d="M -28,485 L -32,560 L -38,665 L -42,750 L -32,758 L -22,680 L -12,600 L -8,520 Z" fill="#101420"/>
+    <path d="M 28,485 L 32,560 L 38,665 L 42,750 L 32,758 L 22,680 L 12,600 L 8,520 Z" fill="#101420"/>
+    
+    <!-- Pant stripes from back -->
+    <line x1="-36" y1="500" x2="-40" y2="745" stroke="#ff14a0" stroke-width="0.8" opacity="0.7"/>
+    <line x1="36" y1="500" x2="40" y2="745" stroke="#ff14a0" stroke-width="0.8" opacity="0.7"/>
+    
+    <!-- Back boots -->
+    <path d="M -44,755 L -22,755 L -18,780 L -42,780 Z" fill="#080c18"/>
+    <path d="M 44,755 L 22,755 L 18,780 L 42,780 Z" fill="#080c18"/>
+    
+  </g>
+  
+  <!-- ============================================ -->
+  <!-- DESIGN NOTES PANEL -->
+  <!-- ============================================ -->
+  <g transform="translate(40, 860)">
+    <rect x="0" y="0" width="1456" height="140" fill="#0a0e1a" stroke="#2a3050" stroke-width="1" opacity="0.9"/>
+    
+    <text x="20" y="25" fill="#8aa0c8" font-family="monospace" font-size="13" font-weight="bold">CHARACTER: Anya | "The Netrunner"</text>
+    
+    <text x="20" y="50" fill="#6a7898" font-family="monospace" font-size="10">PHYSICAL:</text>
+    <text x="20" y="65" fill="#c0c8d8" font-family="monospace" font-size="10">  • Mixed ethnicity | 5'8" | Athletic build (climber, runner)</text>
+    <text x="20" y="78" fill="#c0c8d8" font-family="monospace" font-size="10">  • Short undercut hair, dark brown w/ violet streaks (paint detail)</text>
+    <text x="20" y="91" fill="#c0c8d8" font-family="monospace" font-size="10">  • Heterochromia: left eye natural brown, right eye chrome iris (replacement)</text>
+    <text x="20" y="104" fill="#c0c8d8" font-family="monospace" font-size="10">  • Right arm: full cybernetic replacement (chrome with hex paneling)</text>
+    <text x="20" y="117" fill="#c0c8d8" font-family="monospace" font-size="10">  • Spine cluster: 5 data ports (illegal mod, why she runs)</text>
+    
+    <text x="600" y="50" fill="#6a7898" font-family="monospace" font-size="10">DESIGN LANGUAGE:</text>
+    <text x="600" y="65" fill="#c0c8d8" font-family="monospace" font-size="10">  • Tech jacket: matte midnight blue, magenta seam accents</text>
+    <text x="600" y="78" fill="#c0c8d8" font-family="monospace" font-size="10">  • Modular tactical pants w/ knee armor inserts</text>
+    <text x="600" y="91" fill="#c0c8d8" font-family="monospace" font-size="10">  • Heavy combat boots (knee-high)</text>
+    <text x="600" y="104" fill="#c0c8d8" font-family="monospace" font-size="10">  • Color identity: cyan + magenta vs surrounding cool blues</text>
+    <text x="600" y="117" fill="#c0c8d8" font-family="monospace" font-size="10">  • Silhouette: angular shoulders, narrow waist, weight-forward stance</text>
+    
+    <text x="1100" y="50" fill="#6a7898" font-family="monospace" font-size="10">KRITA WORKFLOW:</text>
+    <text x="1100" y="65" fill="#c0c8d8" font-family="monospace" font-size="10">  • Final size: 3000×4000 @ 300dpi</text>
+    <text x="1100" y="78" fill="#c0c8d8" font-family="monospace" font-size="10">  • Layer count: ~25 (separate skin, cloth, implants, FX)</text>
+    <text x="1100" y="91" fill="#c0c8d8" font-family="monospace" font-size="10">  • Time est: 30-35 hrs per pose</text>
+    <text x="1100" y="104" fill="#c0c8d8" font-family="monospace" font-size="10">  • Brushes: Wet Mix, Glaze, Dry Brush, Custom Skin</text>
+    <text x="1100" y="117" fill="#c0c8d8" font-family="monospace" font-size="10">  • Glow FX: layer-mode Linear Dodge + Gaussian Blur</text>
+  </g>
+  
+</svg>
